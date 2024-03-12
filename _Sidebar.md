@@ -1,2 +1,0 @@
-[[ S1 | PAGE1#PAGE1 ]]
-[[ S2 | PAGE2#PAGE2 ]]
