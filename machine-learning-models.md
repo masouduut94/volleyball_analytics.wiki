@@ -1,1 +1,0 @@
-Here, we describe full details of ML models that are specified for volleyball analytics project.
