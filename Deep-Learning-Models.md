@@ -7,19 +7,65 @@ In this repo, we formulated it this way:
 we sliced each video into **1-second clips** and extracted each clip **into its frames**, which would become **30 frames each**. Then we input them into a **fine-tuned version of [VideoMAE model](https://huggingface.co/MCG-NJU/videomae-huge-finetuned-kinetics) on a custom dataset**, and it **outputs 1 label** denoting `service`, `in-play` and `no-play`. 
 
 The label `service` is the state of the game that **the player tosses the ball**, and hits it to **start the rally**.
-The label `in-play` denotes the game states that the **players are playing, and the event is in progress**, and it hasn't been stopped.
-The label `no-play` denotes the game states that there is no event or the players are just warming up and not playing for the score.  
+
+The label `in-play` denotes the game states that the **players are playing, the event is in progress**, and it hasn't been stopped.
+
+The label `no-play` denotes the game states that there is no event or the players are just warming up and not playing for the score. 
 
 #### Model Architecture:
 
 ![videomae architecture](https://github.com/masouduut94/volleyball_analytics/blob/main/assets/readme/videomae_architecture.jpeg)
 
+Dataset:
+
+**train:**
+
+| no-play| play | service |
+| :---: | :---: | :---: |
+| 7136 | 4886 | 2447 |
+
+**test:**
+
+| no-play| play | service |
+| :---: | :---: | :---: |
+| 794 | 544 | 273 |
+
 #### The training results
 
+**Confusion matrix:**
+
+![confusion matrix](https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/gamestate_classification/3-states/confusion_matrix_model.jpg)
+
+**The evaluation results:**
+
+| eval_accuracy | eval_precision | eval_recall | eval_f1 | eval_loss |
+| :---: | :---: | :---: | :---: | :---: | 
+| 0.9906890130353817 | 0.9911190984494304 | 0.9883168656922177 | 0.9896984571368996 | 2.413252830505371 |
 
 
 # Ball Segmentation
 -------
+Yolov8 is the state-of-the-art architecture in the object detection realm and it's developed by ultralytics group and is used for all object detection/segmentation tasks in this repo.
+
+**Datasets:**
+
+Dataset1: 
+
+[volleyVision ball detection](https://universe.roboflow.com/split/clean2/dataset/2)
+
+| train set | test set |
+| :---: | :---: |
+| 23052 images | 857 images |
+
+Dataset2:
+
+The 2nd dataset is customizedly annotated by myself and it's a segmentation-type annotation.
+
+| train set | test set |
+| :---: | :---: |
+| 3062 images | 384 images |
+
+#### The training results:
 
 
 
@@ -27,8 +73,15 @@ The label `no-play` denotes the game states that there is no event or the player
 # Action Detection
 -------
 
+
+
 # Court Segmentation
 -------
 
+
+dataset: [court segmentation](https://universe.roboflow.com/thesis-r4nbe/volleyball-court-seg)
+
 # Player Detection
 -------
+
+
