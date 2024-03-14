@@ -12,7 +12,7 @@ The label `no-play` denotes the game states that there is no event or the player
 
 #### Model Architecture:
 
-![videomae architecture](assets/readme/videomae_architecture.jpeg)
+![videomae architecture](https://github.com/masouduut94/volleyball_analytics/blob/main/assets/readme/videomae_architecture.jpeg)
 
 #### The training results
 
