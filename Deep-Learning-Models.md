@@ -34,7 +34,7 @@ Dataset:
 
 **Confusion matrix:**
 
-![confusion matrix](https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/gamestate_classification/3-states/confusion_matrix_model.jpg)
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/gamestate_classification/3-states/confusion_matrix_model.jpg">
 
 **The evaluation results:**
 
@@ -65,14 +65,82 @@ The 2nd dataset is customizedly annotated by myself and it's a segmentation-type
 | :---: | :---: |
 | 3062 images | 384 images |
 
+<img src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/labels.jpg" width="800" height="500">
+
+
+
 #### The training results:
 
+<img width="1000" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/results.png">
 
+#### Box-related results:
+
+#### Box PR-curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/BoxPR_curve.png">
+
+#### F1 Curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/BoxF1_curve.png">
+
+
+#### Mask-Related results:
+
+#### Box PR-curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/MaskPR_curve.png">
+
+#### F1 Curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/MaskF1_curve.png">
+
+#### confusion Matrix:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/confusion_matrix.png" />
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/confusion_matrix_normalized.png" />
+
+#### Validation results
+
+![validation results](https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/val_batch0_labels.jpg)
 
 
 # Action Detection
 -------
 
+
+**Datasets:**
+
+Dataset1: 
+
+[volleyVision ball detection](https://universe.roboflow.com/split/clean2/dataset/2)
+
+| train set | test set |
+| :---: | :---: |
+| 23052 images | 857 images |
+
+<img src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/action_detection/version-1/labels.jpg" width="800" height="500">
+
+#### The training results:
+
+<img width="1000" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/action_detection/version-1/results.png">
+
+#### Box-related results:
+
+#### Box PR-curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/action_detection/version-1/PR_curve.png">
+
+#### F1 Curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/action_detection/version-1/F1_curve.png">
+
+
+#### confusion Matrix:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/action_detection/version-1/confusion_matrix.png" />
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/action_detection/version-1/confusion_matrix_normalized.png" />
 
 
 # Court Segmentation
