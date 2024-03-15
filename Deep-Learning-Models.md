@@ -146,10 +146,58 @@ Dataset1:
 # Court Segmentation
 -------
 
+Dataset:
 
-dataset: [court segmentation](https://universe.roboflow.com/thesis-r4nbe/volleyball-court-seg)
+[court segmentation](https://universe.roboflow.com/thesis-r4nbe/volleyball-court-seg)
+
+| train set | validation set | test set|
+| :---: | :---: | :---: | 
+| 1952 images | 557 images | 279 images |
+
+<img src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/labels.jpg" width="800" height="500">
+
+
+
+#### The training results:
+
+<img width="1000" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/court_segmentation/model1/results.png">
+
+#### Box-related results:
+
+#### Box PR-curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/court_segmentation/model1/BoxPR_curve.png">
+
+#### F1 Curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/court_segmentation/model1/BoxF1_curve.png">
+
+
+#### Mask-Related results:
+
+#### Box PR-curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/court_segmentation/model1/MaskPR_curve.png">
+
+#### F1 Curve:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/court_segmentation/model1/MaskF1_curve.png">
+
+#### confusion Matrix:
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/court_segmentation/model1/confusion_matrix.png" />
+
+<img width="800" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/court_segmentation/model1/confusion_matrix_normalized.png" />
+
+#### Validation results
+
+![validation results](https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/court_segmentation/model1/val_batch0_labels.jpg)
+
+
+
+
 
 # Player Detection
 -------
-
+we use pre-trained yolov8n for the detection and tracking of players.
 
