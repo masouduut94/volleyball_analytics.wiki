@@ -115,9 +115,9 @@ Dataset1:
 
 [volleyVision ball detection](https://universe.roboflow.com/split/clean2/dataset/2)
 
-| train set | test set |
+| train set | validation set |
 | :---: | :---: |
-| 23052 images | 857 images |
+| 4032 images | 448 images |
 
 <img src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/action_detection/version-1/labels.jpg" width="800" height="500">
 
