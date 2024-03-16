@@ -62,7 +62,13 @@ This file holds the names of the models and their path to find them.
 
 6. on `.env` change the mode to `test` and then run `make test` to run the backend unit-tests.
 
+#### Start the program
 
+1. Create a db in PostgreSQL with the name `DEV_DB`. 
+2. change the `MODE` in the `.env` file to `development`.
+3. Run this command: `uvicorn src.backend.app.app:app` to start the API listening to requests.
+4. to seed the data to db, just run the script `src.api_init_data.py`.
+5. Now you can run the `main.py` and save the rally videos into db.
 
 
 
