@@ -45,7 +45,7 @@ test:
 3. configure the `setup.yaml` file.
 before running `main.py` we should assign a `match_id` to the game.
 
-To get that court_json file, you should run `/home/masoud/Desktop/projects/volleyball_analytics/src/gui/court_annotation.py` which you are supposed to annotate the court.
+To get that `court_json` file, you should run `/home/masoud/Desktop/projects/volleyball_analytics/src/gui/court_annotation.py` and input the video path to it, then it automatically finds the court corners, and the court attack field. adjust the corners, then press `s` on the keyboard. it outputs the JSON file.
 
 `base_dir` is the base path to save the video outputs.  
 
@@ -58,9 +58,12 @@ base_dir: "/media/masoud/HDD-8TB/DATA/volleyball/"
 4. configure `ml_models.yaml`.
 This file holds the names of the models and their path to find them.
 
-5. make install.
+5. run `make install`. it installs the requirements.
 
-6, make test.
+6. on `.env` change the mode to `test` and then run `make test` to run the backend unit-tests.
+
+
+
 
 
 
