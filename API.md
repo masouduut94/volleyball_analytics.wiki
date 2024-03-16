@@ -1,3 +1,4 @@
+# Install, and configure the requirements.
 The API is developed with the fastAPI framework. The database `Postgres` is used in development. 
 
 To initialize the program, you should go through this procedure.
@@ -7,7 +8,6 @@ To initialize the program, you should go through this procedure.
 2. configure a `.env` file.
 
 ```
-
 MODE=development # or test
 DEV_USERNAME=user1
 DEV_PASSWORD=********
@@ -16,9 +16,7 @@ DEV_DB=volleyball_development
 DEV_PORT=5432
 DEV_DRIVER=postgresql
 TEST_DB_URL=sqlite:///./vb.db
-
 ```
-
 
 3. configure db_conf.
 
