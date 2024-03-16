@@ -67,8 +67,6 @@ The 2nd dataset is customizedly annotated by myself and it's a segmentation-type
 
 <img src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/labels.jpg" width="800" height="500">
 
-
-
 #### The training results:
 
 <img width="1000" height="500" src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/results.png">
@@ -108,12 +106,7 @@ The 2nd dataset is customizedly annotated by myself and it's a segmentation-type
 # Action Detection
 -------
 
-
 **Datasets:**
-
-Dataset1: 
-
-[volleyVision ball detection](https://universe.roboflow.com/split/clean2/dataset/2)
 
 | train set | validation set |
 | :---: | :---: |
