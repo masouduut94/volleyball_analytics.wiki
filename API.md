@@ -1,4 +1,4 @@
-# Install, and configure the requirements.
+# Satisfy the requirements.
 The API is developed with the fastAPI framework. The database `Postgres` is used in development. 
 
 To initialize the program, you should go through this procedure.
