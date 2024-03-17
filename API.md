@@ -1,4 +1,6 @@
 # Satisfy the requirements.
+--------------------
+
 The API is developed with the fastAPI framework. The database `Postgres` is used in development. 
 
 To initialize the program, you should go through this procedure.
@@ -60,7 +62,8 @@ This file holds the names of the models and their path to find them.
 
 6. on `.env` change the mode to `test` and then run `make test` to run the backend unit-tests.
 
-#### Start the program
+# Start the program
+--------
 
 1. Create a db in PostgreSQL with the name `DEV_DB`. 
 2. change the `MODE` in the `.env` file to `development`.
