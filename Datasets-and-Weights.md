@@ -14,6 +14,8 @@ Dataset Link
 | :---: | :---: | :---: |
 | 794 | 544 | 273 |
 
+**weights:** [Google Drive ](https://drive.google.com/file/d/18vtJSLIpaRHOlvXNmwvSd9stYYAEsMcK/view?usp=sharing)
+
 # Ball Segmentation
 -----------
 
@@ -22,6 +24,8 @@ Dataset Link
 | train set | test set |
 | :---: | :---: |
 | 3062 images | 384 images |
+
+**weights:** [Google Drive ](https://drive.google.com/file/d/1KXDunsC1ALOObb303n9j6HHO7Bxz1HR_/view?usp=sharing)
 
 # Ball Detection
 
@@ -43,6 +47,9 @@ Dataset1:
 | :---: | :---: |
 | 4032 images | 448 images |
 
+**weights:** [Google Drive](https://drive.google.com/file/d/1o-KpRVBbjrGbqlT8tOjFv91YS8LIJZw2/view?usp=sharing)
+
+
 # Court Segmentation
 --------------
 
@@ -54,3 +61,4 @@ Dataset1:
 
 <img src="https://github.com/masouduut94/volleyball_analytics/blob/main/assets/wiki/ball_segmentation/model1/labels.jpg" width="800" height="500">
 
+**weights:** [Google Drive](https://drive.google.com/file/d/1bShZ7hxNw_AESEgKf_EyoBXdFqCuL7V-/view?usp=sharing)
