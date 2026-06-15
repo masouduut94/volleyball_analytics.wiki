@@ -15,6 +15,9 @@ Dataset Link
 | 794 | 544 | 273 |
 
 **weights:** [Google Drive ](https://drive.google.com/file/d/18vtJSLIpaRHOlvXNmwvSd9stYYAEsMcK/view?usp=sharing)
+**Dataset:** [Google Drive link](https://drive.google.com/file/d/1bhGTMQUIUPYMlwhNS4z6DwsnMaGKIBpn/view?usp=sharing)
+
+Note that the dataset shared above is not the whole dataset and some of the dataset is wasted. This dataset consists of videos and xml files with CVAT format for image **labels**. the labels are `serving-start`, `serving-end`, `in-game-end`. I made a jupyter notebook file which extracts random clips from serve-start -> serve-end (for category service), serve-end -> in-game-end (in-play category) , and in-game-end -> serve-start (no-play category).
 
 # Ball Segmentation
 -----------
@@ -26,6 +29,7 @@ Dataset Link
 | 3062 images | 384 images |
 
 **weights:** [Google Drive ](https://drive.google.com/file/d/1KXDunsC1ALOObb303n9j6HHO7Bxz1HR_/view?usp=sharing)
+**Datasets:** [Google Drive](https://drive.google.com/file/d/10el9KW4MW-vLNf8sPJvlHjIfAIMgwnlX/view?usp=sharing)
 
 # Ball Detection
 
@@ -48,7 +52,7 @@ Dataset1:
 | 4032 images | 448 images |
 
 **weights:** [Google Drive](https://drive.google.com/file/d/1o-KpRVBbjrGbqlT8tOjFv91YS8LIJZw2/view?usp=sharing)
-
+**Dataset** [Google Drive](https://drive.google.com/file/d/1Xb4P7s9NmSNkeAIY4a9dkznsoVKfwCCg/view?usp=sharing)
 
 # Court Segmentation
 --------------
